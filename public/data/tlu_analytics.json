@@ -1,0 +1,347 @@
+{
+  "overview": {
+    "total_students": 1200,
+    "total_records": 28586,
+    "avg_score_10": 6.78,
+    "avg_gpa_4": 2.51,
+    "pass_rate": 0.9552,
+    "early_warning_count": 205,
+    "rf_accuracy": 0.92,
+    "rf_recall_risk": 0.97
+  },
+  "top10_fail": [
+    {
+      "ma_hp": "TLU313",
+      "ten_hp": "Cấu trúc dữ liệu và giải thuật",
+      "loai_hp": "Cơ sở ngành",
+      "diem_tb": 6.073,
+      "ty_le_truot": 0.083
+    },
+    {
+      "ma_hp": "TLU207",
+      "ten_hp": "Toán rời rạc",
+      "loai_hp": "Cơ sở ngành",
+      "diem_tb": 6.234,
+      "ty_le_truot": 0.074
+    },
+    {
+      "ma_hp": "TLU101",
+      "ten_hp": "Giải tích 1",
+      "loai_hp": "Đại cương",
+      "diem_tb": 6.233,
+      "ty_le_truot": 0.072
+    },
+    {
+      "ma_hp": "TLU312",
+      "ten_hp": "Xác suất thống kê",
+      "loai_hp": "Đại cương",
+      "diem_tb": 6.448,
+      "ty_le_truot": 0.058
+    },
+    {
+      "ma_hp": "TLU523",
+      "ten_hp": "Trí tuệ nhân tạo",
+      "loai_hp": "Chuyên ngành",
+      "diem_tb": 6.379,
+      "ty_le_truot": 0.058
+    },
+    {
+      "ma_hp": "TLU628",
+      "ten_hp": "Học máy",
+      "loai_hp": "Chuyên ngành",
+      "diem_tb": 6.337,
+      "ty_le_truot": 0.057
+    },
+    {
+      "ma_hp": "TLU418",
+      "ten_hp": "Hệ điều hành",
+      "loai_hp": "Cơ sở ngành",
+      "diem_tb": 6.567,
+      "ty_le_truot": 0.056
+    },
+    {
+      "ma_hp": "TLU102",
+      "ten_hp": "Đại số tuyến tính",
+      "loai_hp": "Đại cương",
+      "diem_tb": 6.504,
+      "ty_le_truot": 0.056
+    },
+    {
+      "ma_hp": "TLU525",
+      "ten_hp": "Lập trình khoa học dữ liệu",
+      "loai_hp": "Chuyên ngành",
+      "diem_tb": 6.725,
+      "ty_le_truot": 0.054
+    },
+    {
+      "ma_hp": "TLU206",
+      "ten_hp": "Giải tích 2",
+      "loai_hp": "Đại cương",
+      "diem_tb": 6.37,
+      "ty_le_truot": 0.052
+    }
+  ],
+  "by_major": [
+    {
+      "nganh": "Công nghệ thông tin",
+      "so_sv": 475,
+      "gpa_4_tb": 2.481,
+      "tu_hoc_tb": 9.544,
+      "ty_le_canh_bao": 0.261
+    },
+    {
+      "nganh": "Hệ thống thông tin",
+      "so_sv": 195,
+      "gpa_4_tb": 2.373,
+      "tu_hoc_tb": 9.372,
+      "ty_le_canh_bao": 0.333
+    },
+    {
+      "nganh": "Khoa học máy tính",
+      "so_sv": 187,
+      "gpa_4_tb": 2.704,
+      "tu_hoc_tb": 9.894,
+      "ty_le_canh_bao": 0.176
+    },
+    {
+      "nganh": "Mạng máy tính và TTDL",
+      "so_sv": 133,
+      "gpa_4_tb": 2.384,
+      "tu_hoc_tb": 9.13,
+      "ty_le_canh_bao": 0.301
+    },
+    {
+      "nganh": "Trí tuệ nhân tạo",
+      "so_sv": 210,
+      "gpa_4_tb": 2.724,
+      "tu_hoc_tb": 10.477,
+      "ty_le_canh_bao": 0.205
+    }
+  ],
+  "by_semester": [
+    {
+      "hoc_ky": "2022-2023_HK1",
+      "diem_tb": 6.7616,
+      "ty_le_qua": 0.9417
+    },
+    {
+      "hoc_ky": "2022-2023_HK2",
+      "diem_tb": 6.7036,
+      "ty_le_qua": 0.949
+    },
+    {
+      "hoc_ky": "2023-2024_HK1",
+      "diem_tb": 6.6748,
+      "ty_le_qua": 0.9472
+    },
+    {
+      "hoc_ky": "2023-2024_HK2",
+      "diem_tb": 6.7225,
+      "ty_le_qua": 0.9497
+    },
+    {
+      "hoc_ky": "2024-2025_HK1",
+      "diem_tb": 6.807,
+      "ty_le_qua": 0.9579
+    },
+    {
+      "hoc_ky": "2024-2025_HK2",
+      "diem_tb": 6.8733,
+      "ty_le_qua": 0.9638
+    },
+    {
+      "hoc_ky": "2025-2026_HK1",
+      "diem_tb": 6.9179,
+      "ty_le_qua": 0.9644
+    },
+    {
+      "hoc_ky": "2025-2026_HK2",
+      "diem_tb": 6.8841,
+      "ty_le_qua": 0.965
+    }
+  ],
+  "study_vs_work": [
+    {
+      "nhom_tu_hoc": "<5h/tuần",
+      "Không": 2.01,
+      "Dưới 10h/tuần": 2.07,
+      "10-20h/tuần": 1.6,
+      "Trên 20h/tuần": 1.32
+    },
+    {
+      "nhom_tu_hoc": "5-10h/tuần",
+      "Không": 2.72,
+      "Dưới 10h/tuần": 2.59,
+      "10-20h/tuần": 2.19,
+      "Trên 20h/tuần": 1.75
+    },
+    {
+      "nhom_tu_hoc": "10-16h/tuần",
+      "Không": 3.0,
+      "Dưới 10h/tuần": 2.86,
+      "10-20h/tuần": 2.6,
+      "Trên 20h/tuần": 2.03
+    },
+    {
+      "nhom_tu_hoc": ">16h/tuần",
+      "Không": 3.35,
+      "Dưới 10h/tuần": 3.47,
+      "10-20h/tuần": 2.87,
+      "Trên 20h/tuần": 2.27
+    }
+  ],
+  "corr_matrix": {
+    "gpa_4": {
+      "gpa_4": 1.0,
+      "gpa_10": 1.0,
+      "so_mon_no": -0.55,
+      "vang_tb": -0.85,
+      "diem_dau_vao": 0.56,
+      "gio_tu_hoc_tuan": 0.47,
+      "gio_game_mxh_ngay": -0.26,
+      "gio_ngu_dem": 0.02
+    },
+    "gpa_10": {
+      "gpa_4": 1.0,
+      "gpa_10": 1.0,
+      "so_mon_no": -0.55,
+      "vang_tb": -0.85,
+      "diem_dau_vao": 0.56,
+      "gio_tu_hoc_tuan": 0.48,
+      "gio_game_mxh_ngay": -0.26,
+      "gio_ngu_dem": 0.03
+    },
+    "so_mon_no": {
+      "gpa_4": -0.55,
+      "gpa_10": -0.55,
+      "so_mon_no": 1.0,
+      "vang_tb": 0.47,
+      "diem_dau_vao": -0.32,
+      "gio_tu_hoc_tuan": -0.23,
+      "gio_game_mxh_ngay": 0.15,
+      "gio_ngu_dem": 0.01
+    },
+    "vang_tb": {
+      "gpa_4": -0.85,
+      "gpa_10": -0.85,
+      "so_mon_no": 0.47,
+      "vang_tb": 1.0,
+      "diem_dau_vao": -0.42,
+      "gio_tu_hoc_tuan": -0.29,
+      "gio_game_mxh_ngay": 0.17,
+      "gio_ngu_dem": -0.02
+    },
+    "diem_dau_vao": {
+      "gpa_4": 0.56,
+      "gpa_10": 0.56,
+      "so_mon_no": -0.32,
+      "vang_tb": -0.42,
+      "diem_dau_vao": 1.0,
+      "gio_tu_hoc_tuan": 0.18,
+      "gio_game_mxh_ngay": -0.06,
+      "gio_ngu_dem": 0.01
+    },
+    "gio_tu_hoc_tuan": {
+      "gpa_4": 0.47,
+      "gpa_10": 0.48,
+      "so_mon_no": -0.23,
+      "vang_tb": -0.29,
+      "diem_dau_vao": 0.18,
+      "gio_tu_hoc_tuan": 1.0,
+      "gio_game_mxh_ngay": 0.01,
+      "gio_ngu_dem": 0.01
+    },
+    "gio_game_mxh_ngay": {
+      "gpa_4": -0.26,
+      "gpa_10": -0.26,
+      "so_mon_no": 0.15,
+      "vang_tb": 0.17,
+      "diem_dau_vao": -0.06,
+      "gio_tu_hoc_tuan": 0.01,
+      "gio_game_mxh_ngay": 1.0,
+      "gio_ngu_dem": 0.02
+    },
+    "gio_ngu_dem": {
+      "gpa_4": 0.02,
+      "gpa_10": 0.03,
+      "so_mon_no": 0.01,
+      "vang_tb": -0.02,
+      "diem_dau_vao": 0.01,
+      "gio_tu_hoc_tuan": 0.01,
+      "gio_game_mxh_ngay": 0.02,
+      "gio_ngu_dem": 1.0
+    }
+  },
+  "risk_groups": [
+    {
+      "muc_rui_ro": "Thấp (0)",
+      "so_sv": 539,
+      "gpa_4_tb": 2.995,
+      "so_mon_no_tb": 0.039,
+      "ty_le_canh_bao": 0.026
+    },
+    {
+      "muc_rui_ro": "Trung bình (1)",
+      "so_sv": 334,
+      "gpa_4_tb": 2.613,
+      "so_mon_no_tb": 0.12,
+      "ty_le_canh_bao": 0.15
+    },
+    {
+      "muc_rui_ro": "Cao (2)",
+      "so_sv": 153,
+      "gpa_4_tb": 2.05,
+      "so_mon_no_tb": 0.497,
+      "ty_le_canh_bao": 0.516
+    },
+    {
+      "muc_rui_ro": "Rất cao (≥3)",
+      "so_sv": 174,
+      "gpa_4_tb": 1.353,
+      "so_mon_no_tb": 3.414,
+      "ty_le_canh_bao": 0.931
+    }
+  ],
+  "rf_importance": [
+    {
+      "feature": "lam_them_Dưới 10h/tuần",
+      "importance": 0.0047
+    },
+    {
+      "feature": "lam_them_Không",
+      "importance": 0.0075
+    },
+    {
+      "feature": "lam_them_Trên 20h/tuần",
+      "importance": 0.0181
+    },
+    {
+      "feature": "gio_ngu_dem",
+      "importance": 0.0189
+    },
+    {
+      "feature": "gio_game_mxh_ngay",
+      "importance": 0.0403
+    },
+    {
+      "feature": "gio_tu_hoc_tuan",
+      "importance": 0.0639
+    },
+    {
+      "feature": "no_hk1",
+      "importance": 0.0726
+    },
+    {
+      "feature": "diem_dau_vao",
+      "importance": 0.081
+    },
+    {
+      "feature": "vang_hk1",
+      "importance": 0.1931
+    },
+    {
+      "feature": "gpa_hk1",
+      "importance": 0.4726
+    }
+  ]
+}
